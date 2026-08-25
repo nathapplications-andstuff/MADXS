@@ -6,6 +6,8 @@ Website (watch as guest): https://madxtreamsports.com
 
 Install: on https://madxtreamsports.com click **Download the app**. That fetches `MADXtreamSports.apk` from GitHub Releases. Allow install from the browser if asked.
 
+Issues: https://github.com/nathapplications-andstuff/MADXS/issues
+
 ## Run
 
 Open this folder in Android Studio, or:

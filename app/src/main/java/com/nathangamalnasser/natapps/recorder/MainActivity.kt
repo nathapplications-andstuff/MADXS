@@ -189,6 +189,7 @@ class MainActivity : AppCompatActivity() {
             startActivity(Intent(this, FriendsActivity::class.java))
         }
         binding.btnSiteQr.setOnClickListener { showWebsiteQr() }
+        binding.tvReportIssue.setOnClickListener { openIssuesInBrowser() }
         binding.btnSignIn.setOnClickListener {
             startActivity(Intent(this, LoginActivity::class.java).putExtra(LoginActivity.EXTRA_FROM_APP, true))
             finish()
@@ -285,6 +286,14 @@ class MainActivity : AppCompatActivity() {
         }
         try {
             startActivity(Intent(Intent.ACTION_VIEW, android.net.Uri.parse(url)))
+        } catch (e: Exception) {
+            android.widget.Toast.makeText(this, "No browser found", android.widget.Toast.LENGTH_SHORT).show()
+        }
+    }
+
+    private fun openIssuesInBrowser() {
+        try {
+            startActivity(Intent(Intent.ACTION_VIEW, android.net.Uri.parse(Branding.GITHUB_NEW_ISSUE_URL)))
         } catch (e: Exception) {
             android.widget.Toast.makeText(this, "No browser found", android.widget.Toast.LENGTH_SHORT).show()
         }

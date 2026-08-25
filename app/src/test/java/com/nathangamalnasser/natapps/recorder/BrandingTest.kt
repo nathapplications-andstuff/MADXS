@@ -15,6 +15,13 @@ class BrandingTest {
     }
 
     @Test
+    fun issues_pointAtMadxsGithubTracker() {
+        assertEquals("nathapplications-andstuff/MADXS", Branding.GITHUB_REPO)
+        assertEquals("https://github.com/nathapplications-andstuff/MADXS/issues", Branding.GITHUB_ISSUES_URL)
+        assertEquals("https://github.com/nathapplications-andstuff/MADXS/issues/new", Branding.GITHUB_NEW_ISSUE_URL)
+    }
+
+    @Test
     fun startButton_saysStartSession() {
         assertEquals("●  START SESSION", Branding.START_SESSION_LABEL)
         assertEquals("Start new session", Branding.START_NEW_OPTION)

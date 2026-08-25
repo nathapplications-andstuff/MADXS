@@ -1,0 +1,22 @@
+name: Bug
+description: Something is broken in the app or on the site
+title: "[bug] "
+body:
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Where
+      options:
+        - Android app
+        - Website
+        - iOS app
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, what you got.
+    validations:
+      required: true

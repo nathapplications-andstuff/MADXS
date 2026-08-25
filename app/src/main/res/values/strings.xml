@@ -3,4 +3,5 @@
     <string name="app_name">MADXS</string>
     <string name="app_full_name">MADXtreamSports</string>
     <string name="app_tagline">MAD = Motion Active Data</string>
+    <string name="report_issue">Report an issue</string>
 </resources>
